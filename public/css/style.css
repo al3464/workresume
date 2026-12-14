@@ -1,0 +1,87 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #0f0e17;
+  color: #e6e4f0;
+  line-height: 1.6;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 1rem 3rem;
+  background: radial-gradient(circle at top, #2a2350, #0f0e17 70%);
+}
+
+.hero h1 { font-size: 2.6rem; letter-spacing: 2px; }
+.subtitle { color: #a99fd6; margin-top: .5rem; }
+
+.links { margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.links a {
+  color: #c7bdf5; text-decoration: none;
+  border: 1px solid #4a3f7a; padding: .4rem 1rem; border-radius: 999px;
+  transition: .2s;
+}
+.links a:hover { background: #4a3f7a; }
+
+.section { max-width: 960px; margin: 0 auto; padding: 3rem 1.2rem; }
+.section h2 { font-size: 1.6rem; margin-bottom: 1.5rem; border-left: 4px solid #7c6cf0; padding-left: .7rem; }
+
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }
+.card {
+  background: #1a1730; border: 1px solid #2e2850; border-radius: 14px;
+  padding: 1.4rem; transition: transform .2s, border-color .2s;
+}
+
+.card {
+  background-size: contain;      /* 整张图完整显示，不裁剪 */
+  background-position: center;   /* 居中 */
+  background-repeat: no-repeat;
+  background-color: #1a1730;     /* 图不占满时的底色 */
+  min-height: 220px;             /* 按截图比例调高 */
+}
+
+.card:hover { transform: translateY(-4px); border-color: #7c6cf0; }
+.card h3 { margin-bottom: .5rem; color: #d8d2ff; }
+.card p { font-size: .9rem; color: #a99fd6; margin-bottom: 1rem; }
+
+.btn {
+  display: inline-block; background: #7c6cf0; color: #fff;
+  padding: .45rem 1.1rem; border-radius: 8px; text-decoration: none;
+  font-size: .9rem; transition: .2s;
+}
+.btn:hover { background: #5e4dd6; }
+
+.panel {
+  background: #1a1730; border: 1px solid #2e2850; border-radius: 14px;
+  padding: 1.4rem; margin-bottom: 1.4rem;
+}
+.panel h3 { font-size: 1.1rem; margin-bottom: 1rem; color: #d8d2ff; }
+
+input, textarea, button {
+  font-family: inherit; font-size: .9rem;
+}
+input[type="text"], textarea {
+  width: 100%; background: #0f0e17; border: 1px solid #3a3360;
+  color: #e6e4f0; padding: .6rem .8rem; border-radius: 8px; margin-bottom: .7rem;
+}
+textarea { min-height: 70px; resize: vertical; }
+button {
+  background: #7c6cf0; color: #fff; border: none;
+  padding: .5rem 1.2rem; border-radius: 8px; cursor: pointer; transition: .2s;
+}
+button:hover { background: #5e4dd6; }
+
+.msg-list { list-style: none; margin-top: 1rem; }
+.msg-list li {
+  background: #0f0e17; border: 1px solid #2e2850; border-radius: 10px;
+  padding: .7rem 1rem; margin-bottom: .6rem; font-size: .88rem;
+}
+.msg-list li strong { color: #c7bdf5; }
+.msg-list li .time { font-size: .75rem; color: #6a6290; margin-left: .5rem; }
+.msg-list li .del { float: right; color: #ef6b8b; cursor: pointer; font-size: .78rem; }
+
+.result { margin-top: .8rem; font-size: .88rem; color: #a99fd6; }
+.result img { max-width: 200px; border-radius: 8px; margin-top: .5rem; }
+
+footer { text-align: center; padding: 2rem; color: #6a6290; font-size: .82rem; }
