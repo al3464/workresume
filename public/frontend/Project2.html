@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Giphy Finder</title>
+	<link rel="stylesheet" type="text/css" href="css/styles.css">
+	<script src=js/main.js> </script> 
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+
+<body>
+	<header>
+		<h1>Giphy Finder</h1>
+	</header>
+	<br><br><br>
+	<div class="widgets">
+		<input id="searchterm" type="text" size="40" maxlength="10" autocomplete= "on" autofocus value="Let's search!" />
+		<button type="button" id="search" class="green">Go!</button>
+	</div>
+	
+
+	<div class="popular">
+	<button type="button" id="popular" class="pink">Popular</button>
+	<button type="button" id="gaming" class="pink">Random</button>			
+	</div>
+	<div class="textBox"> <ul id="searchHistory"></ul> 
+	</div>
+	<br><br>
+	<div id="status">Are you ready???</div>
+	<div class="numbers">
+		Limits:
+		<select id="limit">
+
+			<option value="5">5</option>
+			<option value="10" selected>10</option>
+			<option value="25">25</option>
+			<option value="50">50</option>
+			<option value="100">100</option>
+		
+		</select>
+	</div>
+	
+	<hr>
+
+	<h2>Results</h2>
+	<div id="content">
+		<p>Get some data!!</p>
+	</div>
+
+
+</body>
+
+</html>

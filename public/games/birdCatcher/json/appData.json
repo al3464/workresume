@@ -1,0 +1,10 @@
+{
+	"presets" : [
+		{          
+			"title" : "Bird Catcher",
+            "description" : "Use WASD or arrow key to control the cat to catch birds to get the target points.",
+			"text-colors" : ["Black","Pink","Green", "Purple"],
+			"text-fonts" : ["Andale Mono", "Courier", "Lucida Console", "Monaco"]
+		}
+	]
+}

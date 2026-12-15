@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+    <link rel="apple-touch-icon" sizes="72x72" href="source/pokemon_121114.ico">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+        integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles/about.css">
+    <link href="styles/interface.css" type="text/css" rel="stylesheet" />
+</head>
+
+<body>
+    <nav class="navbar has-shadow is-white">
+
+        <div class="navbar-brand">
+
+            <a class="navbar-burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </a>
+        </div>
+        <div class="navbar-menu" id="nav-links">
+            <div class="navbar-start pt-5 pb-3 px-4 mx-1">
+                <a class="navbar-item px-2" href="about.html">
+                    Home
+                </a>
+
+                <a class="navbar-item px-2">
+                    Game
+                </a>
+
+                <a class="navbar-item px-2" href="documentation.html">
+                    Sources
+                </a>
+            </div> <!-- end navbar-start -->
+        </div>
+    </nav>
+
+    <section>
+        <div class="column">
+            <div class="hero is-large is-info p-2">
+                <div class="hero-head">
+                    <h2 class="title" id="text-title">
+                        ???
+                    </h2>
+                    <h2 class="title"><span>You are here.</span>
+                        <igm-here data-text="Game page"></igm-here>
+                    </h2>
+                    <p class="subtitle"></p>
+                    <p class="subtitle" id="text-description">
+                        ???
+                    </p>
+                </div>
+                <canvas id="canvasPreset">
+                    Get a real browser!
+                </canvas>
+                <label class="select-text-color">Text Color
+                    <select id="select-text-color">
+                        <option>???</option>
+                    </select>
+                </label>
+                <div class="widgets">
+                    Change Control
+                    <select id="limit">
+                        <option selected value="arrow">Arrow</option>
+                        <option value="wasd">WASD</option>
+                    </select>
+                </div>
+                <div class="hero-footer">
+                    <custom-logo email-name="al3464@rit.edu" background-color="#33FFFF"></custom-logo>
+                </div>
+
+
+            </div>
+        </div>
+
+    </section>
+    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+    <!-- https://github.com/pixijs/pixi.js?utm_source=html5weekly -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/5.1.3/pixi.min.js"></script>
+    <!--  https://github.com/goldfire/howler.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.1/howler.min.js"></script>
+    <script src="https://www.kkkk1000.com/js/bump.js"></script>
+    <script src="src/index.js"></script>
+    <script src="src/sprite.js" type="module"></script>
+    <script src="src/preset.js" type="module"></script>
+    <script src="src/here.js" type="module"></script>
+    <script src="src/icon.js" type="module"></script>
+    <label class="select-text-color">Choose Preset
+        <select id="select-presets">
+            <option>???</option>
+        </select>
+    </label>
+</body>
+
+</html>

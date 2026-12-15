@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon finder</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+        integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navbar has-shadow is-white">
+
+        <div class="navbar-brand">
+
+            <a class="navbar-burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </a>
+        </div>
+        <div class="navbar-menu" id="nav-links">
+            <div class="navbar-start pt-5 pb-3 px-4 mx-1">
+                <a class="navbar-item px-2" href="about.html">
+                    Home
+                </a>
+
+                <a class="navbar-item px-2">
+                    Game
+                </a>
+
+                <a class="navbar-item px-2" href="documentation.html">
+                    Sources
+                </a>
+
+            </div> <!-- end navbar-start -->
+        </div>
+    </nav>
+    <section>
+        <div class="column">
+            <div class="hero is-large is-info p-2">
+                <div class="hero-head">
+                    <p class="title">
+                        Pokemon Finder
+                    </p>
+                    <h2>
+                        Info about the project
+                    </h2>
+                    <hr>
+                    <h2>
+                        PROJECT REQUIREMENTS
+                    </h2>
+                    <p>
+                        https://github.com/tonethar/IGME-330-Fall-2021/blob/main/projects/project-3.md
+                    </p>
+
+
+                    <h2>
+                        RESOURCES UTILIZED
+                    </h2>
+                    <p>
+                        Code snippet sites:<br>
+                        https://github.com/tonethar/IGME-330-Master/blob/master/notes/HW-bulma-1.md<br>
+                        How I got those sprites:<br>
+                        https://www.pinterest.com/pin/AWDKyJR-jJhoMyngyB5oMQA9iIEz0sSZm9-CMZIMKRZg_pMXsyoLzDk/<br>
+                        https://opengameart.org/content/wooden-house-with-animated-door-pixel-art<br>
+                        How I learn to activate sprite and howl<br>
+                        Howl from 235<br>
+                        https://people.rit.edu/al3464/235/Project2/Project2.html<br>
+                        https://www.youtube.com/watch?v=EYf_JwzwTlQ&list=RDCMUCEqc149iR-ALYkGM6TG-7vQ&index=1<br>
+
+                    </p>
+
+                    <h2>
+                        NOTEWORTHY
+                    </h2>
+                    <p>
+                        Mobile Friendly:<br>
+                        1."Mobile Friendly" with Hamburger menu.<br>
+                        2.Code:<br>
+                        All the code is in 8 logically ES6 modules that respect DRY<br>
+                        Custon ES6 class written by me for managing localStorage <br>
+                        3.User Experience:<br>
+                        User can use WASD to control the cat to catch bird to earn points. When you reach the target<br>
+                        points you can get to next level.<br>
+                        The bottom control can change the color of text.<br>
+                        There's a system of navigation that can tell you which page you are located.<br>
+                        The favorite pokemon will be stored in the Favorites websiite.<br>
+                        Three web components are placed properly. They are separated scripts which are "here.js",<br>
+                        "icon.js", "template"<br>
+
+                    </p>
+
+                    <h2>
+                        GRADING
+                    </h2>
+                    <p>
+                        Requirements met:<br>
+                        The website has three webComponnets and three controls.<br>
+                        The headline and description are loaded via fetch() from an external JSON file.<br>
+                        There is an embedded font.<br>
+                        No error or warnings.<br>
+                        The game theme aims to let players feel enjoyable when they are playing this game.<br>
+                        This game is very easy to control.<br>
+                        HTML validation is perfect.<br>
+                    </p>
+
+
+                    <h2>
+                        TO DO
+                    </h2>
+                    <p>
+                        Home:<br>
+                        A screenshot of my game and the story behind this game. Click the button to see the story
+                        behind<br>
+                        this game. Also a navigate system.<br>
+                        Game:<br>
+                        Use canvas to initialize the game scene and player will use WASD control key to catch the
+                        birds.<br>
+                        There's two control buttons that can change text color and background color.<br>
+
+                    </p>
+                </div>
+                <div class="hero-footer">
+                    <custom-logo email-name="al3464@rit.edu" background-color="#33FFFF"></custom-logo>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <script src="src/index.js"></script>
+    <script src="src/icon.js"></script>
+</body>
+
+</html>

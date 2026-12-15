@@ -1,0 +1,29 @@
+.p-3{
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    width:50%;
+}
+
+.title, .subtitle, .hero-footer, .label, .select-text-color, .here, template, #normalContent,.widgets{
+    text-align: center;
+}
+
+.navbar-item{
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    width:40%;
+}
+
+.tem{
+    text-align: center;
+}
+
+.mySize{
+    font-size: 10px;
+}
+
+
+
+ 

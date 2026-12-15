@@ -1,0 +1,176 @@
+
+* {
+    font-family: verdana, tahoma, sans-serif;
+}
+
+body{
+    background-color:rgb(250, 216, 221);
+}
+
+header {
+
+    background: url(../images/freeImges.jpg);
+    height: 150px;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+@font-face {
+    font-family: customFont;
+    src: url(SEASRN__.ttf);
+}
+
+header h1 {
+    font-family: customFont;
+    margin: 0;
+    color: orangered;
+    text-align: center;
+    font-size: 70px;
+
+}
+
+#status {
+    font-style: italic;
+    height: 32px;
+}
+
+.result {
+    font-family: customFont;
+    position: relative;
+    height: 175px;
+    width: 100px;
+    float: left;
+    border: 1px solid gray;
+    padding: 5px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.result img {
+    position: absolute;
+    left: 5px;
+    bottom: 5px;
+    display: block;
+
+}
+
+.textBox{
+    border:1px solid pink;
+    width:400px;
+    height: 300px;
+    overflow-y: scroll;
+    text-align:center;
+    margin: 0 auto;
+    margin-top:10px;
+		width: 400px;
+}
+
+.result span {
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+}
+
+.result audio {
+    width: 130px;
+}
+
+button.pink{
+    border-color:white;
+    background-color: pink;
+    text-align:center;
+    border-radius:100px;
+    font-size:5px;
+    
+}
+
+.popular{
+    margin-top:15px;
+    margin-left:-120px;
+    width: 100%;
+    text-align: center;
+}
+
+button.green{
+    border-color:white;
+    background-color: pink;
+    text-align:center;
+    border-radius:3px;
+    font-size:2px;
+    padding-top: 3px;
+
+}
+
+
+button:hover{
+    background-color:white;
+}
+
+#status{
+    color:white;
+    text-align:center;
+    font-weight: bold;
+    
+}
+
+
+
+option {
+    border-color: pink;
+}
+
+button:active {
+    box-shadow: 0 0 6px rgba(192, 189, 189, 0.6);
+}
+
+button:focus {
+    outline: 0;
+}
+
+
+.numbers{
+    margin-top: 10px;;
+    font-size: 10px;
+    color:pink;
+
+}
+
+#limit{
+
+    background-color:pink;
+    width:50px;
+    border-radius:5px;
+    border-color:pink;
+    color:white;    
+    text-align:center;
+}
+
+h2 {
+    font-family: customFont;
+}
+
+#searchterm {
+    margin: 0 auto;
+    display: inline-block;
+    border-color: pink;
+    border-radius: 5px;
+    color: pink;
+    opacity: 50%;
+}
+
+.widgets {
+    width: 100%;
+    text-align: center;
+}
+
+@media (min-width: 1px) and (max-width: 767px) {
+    header {
+        font-size:30px;
+    }
+
+
+
+}

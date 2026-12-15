@@ -1,0 +1,15 @@
+canvas {
+    width: 840px; 
+    height: 600px;
+    border: 10px solid rgb(81, 231, 224);
+    background: pink;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+h1{
+    text-align: center;
+}
