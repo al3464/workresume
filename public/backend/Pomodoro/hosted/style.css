@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#loginbody {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f2f5;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+.topbar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+    padding: 8px 0 0 0;
+    width: 330px;
+}
+
+.cpbar{
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+    padding: 8px 0 0 0;
+    width: 400px;
+}
+
+.navlink a {
+    display: inline-block;
+    background: transparent;
+    color: rgb(248, 142, 142);
+    font-weight: 600;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 16px;
+}
+
+#changePassword{
+    display: inline-block;
+    background: transparent;
+    color: rgb(248, 142, 142);
+    font-weight: 600;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 16px;
+}
+
+#logout {
+    margin-top: 20px;
+    margin-left: 50px;
+    /* 或者 */
+    transform: translate(20px, -10px);
+}
+
+.navlink a:hover {
+    background: #f85e5e;
+    color: #fdfdfd;
+}
+
+/* 卡片容器（由 React 渲染在 #content 内） */
+.loginbar {
+    background: rgb(248, 150, 150);
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    padding: 32px 24px;
+    width: auto;
+    box-sizing: border-box;
+    margin-top: 0;
+}
+
+
+
+
+/* 确保 #content 没有额外边距 */
+#content {
+    margin-top: 0;
+    line-height: 0;
+}
+
+/* 表单布局：label 和 input 同一行 */
+.mainForm {
+    display: grid;
+    gap: 16px 12px;
+    align-items: center;
+}
+
+#cpForm{
+    grid-template-columns: 150px 1fr;
+}
+
+.mainForm label {
+    text-align: right;
+    margin: 0;
+    font-weight: 500;
+}
+
+.mainForm input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.mainForm input:focus {
+    outline: none;
+    border-color: #f34d1b;
+}
+
+/* 提交按钮跨两列 */
+.mainForm .formSubmit {
+    grid-column: span 2;
+    background: #ee5555;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+
+.mainForm .formSubmit:hover {
+    background: #f3b3b3;
+}
+
+.hidden {
+    display: none;
+}
+
+
+.taskForm {
+    text-align: center;
+    border: 2px solid #cc4a33;
+    height: auto;            
+    min-height: 200px;
+    width: 300px;
+    padding: 10px 0;
+    background-color: #f39292;
+    border-radius: 4px; 
+}
+
+
+#taskMessage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: transparent;
+    overflow: hidden;
+}
+
+#errorMessage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    font-size: 12px;
+    font-family: 'Press Start 2P', monospace;
+    color: red;
+    text-align: center;
+    word-wrap: break-word;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.catspeak {
+    display: flex;
+    gap: 20px;               
+}
+
+.speech-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+#speech {
+    display: block;
+    height: auto;
+    width: 120px;
+    bottom: 30px;  
+    right:10px;
+}
+
+#appBody{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.taskPanel {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;          
+    flex-wrap: wrap;    /*use for small screen*/ 
+}
+
+.task {
+    height:150px;
+    background-image: url('/assets/img/taskbackground.png');
+    margin-bottom: 20px;
+    text-align: center;
+    
+
+}
+
+#tasks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px;  /* 卡片之间的间距 */
+    border: 2px solid #e76767;        
+    border-radius: 20px;             
+    padding: 16px;                    
+    background-color: #ffffff;      
+    width:650px;
+}
+
+#taskName {
+    min-height: 180px;
+    width: 250px;
+}
+
+.taskName{
+    transform: translateY(50px);  
+    color:rgb(255, 254, 254);
+}
+
+.buttonControl{
+    transform: translateY(70px);  
+}
+
+.back{
+    color:black;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.pomodoroTimer{
+    position: fixed;         
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    width: 300px;            
+    height: 200px;
+    border-radius: 14px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color: #c24728;
+    border: 5px solid #265e06; 
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.timeControls{
+    display: flex;
+    justify-content: center;
+    gap: 20px;  
+}
+
